@@ -1,0 +1,286 @@
+[
+  {
+    "id": "ad-casa-de-la-vall",
+    "countryCode": "AD",
+    "variant": "default",
+    "purpose": "Keep the AD prefix inside the postcode.",
+    "input": {
+      "recipient": "Casa de la Vall",
+      "addressLines": [
+        "Carrer de la Vall"
+      ],
+      "locality": "Andorra la Vella",
+      "region": null,
+      "postalCode": "AD500"
+    },
+    "expectedDomesticLines": [
+      "Casa de la Vall",
+      "Carrer de la Vall",
+      "AD500 Andorra la Vella"
+    ]
+  },
+  {
+    "id": "ag-government-house-museum",
+    "countryCode": "AG",
+    "variant": "default",
+    "purpose": "Omit a missing postcode without adding a blank line.",
+    "input": {
+      "recipient": "Government House Museum",
+      "addressLines": [
+        "Independence Drive and Church Street"
+      ],
+      "locality": "St. John’s",
+      "region": null,
+      "postalCode": null
+    },
+    "expectedDomesticLines": [
+      "Government House Museum",
+      "Independence Drive and Church Street",
+      "St. John’s"
+    ]
+  },
+  {
+    "id": "ao-agostinho-neto-memorial",
+    "countryCode": "AO",
+    "variant": "default",
+    "purpose": "Preserve the second address line and accents.",
+    "input": {
+      "recipient": "Memorial Dr. António Agostinho Neto",
+      "addressLines": [
+        "Avenida Dr. António Agostinho Neto",
+        "Praia do Bispo"
+      ],
+      "locality": "Luanda",
+      "region": null,
+      "postalCode": null
+    },
+    "expectedDomesticLines": [
+      "Memorial Dr. António Agostinho Neto",
+      "Avenida Dr. António Agostinho Neto",
+      "Praia do Bispo",
+      "Luanda"
+    ]
+  },
+  {
+    "id": "at-schoenbrunn-palace",
+    "countryCode": "AT",
+    "variant": "default",
+    "purpose": "Keep ß and place the postcode before the city.",
+    "input": {
+      "recipient": "Schönbrunn Palace",
+      "addressLines": [
+        "Schönbrunner Schloßstraße 47"
+      ],
+      "locality": "Wien",
+      "region": null,
+      "postalCode": "1130"
+    },
+    "expectedDomesticLines": [
+      "Schönbrunn Palace",
+      "Schönbrunner Schloßstraße 47",
+      "1130 Wien"
+    ]
+  },
+  {
+    "id": "au-sydney-opera-house",
+    "countryCode": "AU",
+    "variant": "default",
+    "purpose": "Place the state abbreviation between city and postcode.",
+    "input": {
+      "recipient": "Sydney Opera House",
+      "addressLines": [
+        "Bennelong Point"
+      ],
+      "locality": "Sydney",
+      "region": "NSW",
+      "postalCode": "2000"
+    },
+    "expectedDomesticLines": [
+      "Sydney Opera House",
+      "Bennelong Point",
+      "Sydney NSW 2000"
+    ]
+  },
+  {
+    "id": "eg-national-museum-of-egyptian-civilization-ar",
+    "countryCode": "EG",
+    "variant": "ar",
+    "purpose": "Preserve the logical order of the Arabic address as supplied by the museum, with no postcode supplied.",
+    "input": {
+      "recipient": "المتحف القومى للحضارة المصرية",
+      "addressLines": [
+        "الفسطاط - عين الصيرة"
+      ],
+      "locality": "القاهرة",
+      "region": null,
+      "postalCode": null
+    },
+    "expectedDomesticLines": [
+      "المتحف القومى للحضارة المصرية",
+      "الفسطاط - عين الصيرة",
+      "القاهرة"
+    ]
+  },
+  {
+    "id": "lk-colombo-national-museum",
+    "countryCode": "LK",
+    "variant": "default",
+    "purpose": "Keep both leading zeroes and place the postcode after the city.",
+    "input": {
+      "recipient": "Colombo National Museum",
+      "addressLines": [
+        "53, Sir Marcus Fernando Mawatha"
+      ],
+      "locality": "Colombo",
+      "region": null,
+      "postalCode": "00700"
+    },
+    "expectedDomesticLines": [
+      "Colombo National Museum",
+      "53, Sir Marcus Fernando Mawatha",
+      "Colombo 00700"
+    ]
+  },
+  {
+    "id": "lu-nationalmusee-um-feschmaart",
+    "countryCode": "LU",
+    "variant": "default",
+    "purpose": "Add the display prefix L- to the numeric postcode.",
+    "input": {
+      "recipient": "Nationalmusée um Fëschmaart",
+      "addressLines": [
+        "Marché-aux-Poissons"
+      ],
+      "locality": "Luxembourg",
+      "region": null,
+      "postalCode": "2345"
+    },
+    "expectedDomesticLines": [
+      "Nationalmusée um Fëschmaart",
+      "Marché-aux-Poissons",
+      "L-2345 Luxembourg"
+    ]
+  },
+  {
+    "id": "nl-rijksmuseum",
+    "countryCode": "NL",
+    "variant": "default",
+    "purpose": "Preserve the internal postcode space and uppercase the city.",
+    "input": {
+      "recipient": "Rijksmuseum",
+      "addressLines": [
+        "Museumstraat 1"
+      ],
+      "locality": "Amsterdam",
+      "region": null,
+      "postalCode": "1071 XX"
+    },
+    "expectedDomesticLines": [
+      "Rijksmuseum",
+      "Museumstraat 1",
+      "1071 XX  AMSTERDAM"
+    ]
+  },
+  {
+    "id": "pl-national-museum-in-warsaw",
+    "countryCode": "PL",
+    "variant": "default",
+    "purpose": "Keep the leading zeroes and postcode hyphen.",
+    "input": {
+      "recipient": "Muzeum Narodowe w Warszawie",
+      "addressLines": [
+        "Aleje Jerozolimskie 3"
+      ],
+      "locality": "Warszawa",
+      "region": null,
+      "postalCode": "00-495"
+    },
+    "expectedDomesticLines": [
+      "Muzeum Narodowe w Warszawie",
+      "Aleje Jerozolimskie 3",
+      "00-495 Warszawa"
+    ]
+  },
+  {
+    "id": "sk-historicke-muzeum",
+    "countryCode": "SK",
+    "variant": "default",
+    "purpose": "Preserve the internal space and two-space city separator.",
+    "input": {
+      "recipient": "Historické múzeum",
+      "addressLines": [
+        "Hrad"
+      ],
+      "locality": "Bratislava",
+      "region": null,
+      "postalCode": "811 06"
+    },
+    "expectedDomesticLines": [
+      "Historické múzeum",
+      "Hrad",
+      "811 06  Bratislava"
+    ]
+  },
+  {
+    "id": "us-harvard-massachusetts-hall",
+    "countryCode": "US",
+    "variant": "default",
+    "purpose": "Keep the leading zero and the comma after the city.",
+    "input": {
+      "recipient": "Harvard University",
+      "addressLines": [
+        "Massachusetts Hall"
+      ],
+      "locality": "Cambridge",
+      "region": "MA",
+      "postalCode": "02138"
+    },
+    "expectedDomesticLines": [
+      "Harvard University",
+      "Massachusetts Hall",
+      "Cambridge, MA 02138"
+    ]
+  },
+  {
+    "id": "tw-national-central-library-zh",
+    "countryCode": "TW",
+    "variant": "zh",
+    "purpose": "Keep the postcode, city, district and street together on the published Chinese address line, followed by the recipient.",
+    "input": {
+      "recipient": "國家圖書館",
+      "addressLines": [
+        "中正區",
+        "中山南路20號"
+      ],
+      "locality": "臺北市",
+      "region": null,
+      "postalCode": "100201"
+    },
+    "expectedDomesticLines": [
+      "100201臺北市中正區中山南路20號",
+      "國家圖書館"
+    ]
+  },
+  {
+    "id": "tw-national-central-library-en",
+    "countryCode": "TW",
+    "variant": "en",
+    "purpose": "Render the same institution in script-specific line order.",
+    "input": {
+      "recipient": "National Central Library",
+      "addressLines": [
+        "No. 20, Zhongshan S. Rd.",
+        "Zhongzheng District"
+      ],
+      "locality": "Taipei",
+      "region": null,
+      "postalCode": "100201"
+    },
+    "expectedDomesticLines": [
+      "National Central Library",
+      "No. 20, Zhongshan S. Rd.",
+      "Zhongzheng District",
+      "Taipei 100201"
+    ]
+  }
+]
